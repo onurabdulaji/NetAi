@@ -1,0 +1,27 @@
+﻿@using NetCoreAI.Project2_ApiConsumeUI.Dtos
+
+@model CreateCustomerDto
+@{
+    Layout = null;
+}
+
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+
+
+<form method="post">
+    <div class="container">
+        <br />
+        <br />
+        <label>Musteri Adi</label>
+        <input type="text" asp-for="CustomerName" class="form-control" />
+        <br />
+        <label>Musteri Soyadi</label>
+        <input type="text" asp-for="CustomerSurname" class="form-control" />
+        <br />
+        <label>Musteri Bakiyesi</label>
+        <input type="text" asp-for="CustomerBalance" class="form-control" />
+        <br />
+        <button class="btn btn-primary">Musteri Olustur</button>
+    </div>
+</form>

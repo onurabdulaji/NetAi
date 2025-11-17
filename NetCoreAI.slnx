@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NetCoreAI.Project1_ApiDemo/NetCoreAI.Project1_ApiDemo.csproj" />
+  <Project Path="NetCoreAI.Project2_ApiConsumeUI/NetCoreAI.Project2_ApiConsumeUI.csproj" />
+</Solution>

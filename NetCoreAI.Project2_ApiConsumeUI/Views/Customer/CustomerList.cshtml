@@ -1,0 +1,33 @@
+﻿@using NetCoreAI.Project2_ApiConsumeUI.Dtos
+@model List<ResultCustomerDto>
+@{
+    Layout = null;
+}
+
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+
+<div class="container">
+    <br />
+    <br />
+    <table class="table table-bordered">
+        <tr>
+            <th>#</th>
+            <th>Musteri Adi Soyadi</th>
+            <th>Musteri Bakiye</th>
+            <th>Sil</th>
+            <th>Guncelle</th>
+        </tr>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.CustomerId</td>
+                <td>@item.CustomerName @item.CustomerSurname</td>
+                <td>@item.CustomerBalance</td>
+                <td><a href="/Customer/DeleteCustomer/@item.CustomerId" class="btn btn-danger">Sil</a></td>
+                <td><a href="/Customer/UpdateCustomer/@item.CustomerId" class="btn btn-success">Guncelle</a></td>
+            </tr>
+        }
+    </table>
+    <a href="/Customer/CreateCustomer/" class="btn btn-primary">Yeni Musteri Girisi</a>
+</div>
