@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="NetCoreAI.Project1_ApiDemo/NetCoreAI.Project1_ApiDemo.csproj" />
   <Project Path="NetCoreAI.Project2_ApiConsumeUI/NetCoreAI.Project2_ApiConsumeUI.csproj" />
+  <Project Path="NetCoreAI.Project3_RapidApi/NetCoreAI.Project3_RapidApi.csproj" />
+  <Project Path="NetCoreAI.Project4_OpenAiChat/NetCoreAI.Project4_OpenAiChat.csproj" />
 </Solution>
